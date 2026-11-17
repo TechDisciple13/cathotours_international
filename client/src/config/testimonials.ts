@@ -24,8 +24,8 @@ const make = (id: number, edition: Edition['key'], n: number, extra: Extra = {})
 }
 
 export const testimonials: Testimonial[] = [
-  make(1, 'benin', 1),
-  make(2, 'benin', 2),
-  make(3, 'ghana', 1),
-  make(4, 'cotedivoire', 1),
+  make(1, 'benin', 1, { quote: 'Grâce à CathoTours j’ai rencontré des personnes incroyables et bienveillantes. J’ai pu élargir mon réseau dans différents pays de la sous-région ouest-africaine et à l’international. Catho Tours International est une porte ouverte sur le monde. Je ne raterai aucune expérience de Catho Tours International. ', author: 'Alain', role: 'Père Promoteur' }),
+  make(2, 'benin', 2, { quote: '...', author: '...', role: '...' }),
+  make(3, 'ghana', 1, { quote: '...', author: '...', role: '...' }),
+  make(4, 'cotedivoire', 1, { quote: '...', author: '...', role: '...' }),
 ]
