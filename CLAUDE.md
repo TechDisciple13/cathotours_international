@@ -55,9 +55,9 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 - Backend déjà en place : inscription (validation, anti-spam honeypot, limite 10 requêtes par 15 min, e-mail d'accusé de réception, e-mail interne, ligne Google Sheets) et enregistrement des adresses de newsletter (JSON local et onglet Sheets), avec tests `npm test`.
 
 ### Reste à corriger (anomalies connues)
-1. **Doublons à supprimer** si présents dans le dépôt : `config/destinations.ts` et `sections/Destinations.tsx` (remplacés par `editions.ts` et `EditionsSection.tsx`). Supprimer aussi toute clé `destinations.*` restante dans les 4 fichiers de langue.
+1. ~~**Doublons destinations**~~ : fait (vérifié le 2026-12-04, aucun fichier ni clé `destinations.*` restant).
 2. **Page `/temoignages`** : renommer `pages/Testimonials.tsx` en `pages/TestimonialsPage.tsx` (même nom que `sections/Testimonials.tsx`, source de confusion) et mettre à jour l'import dans `App.tsx`.
-3. **Script i18n** : `check-i18n.mjs` doit être dans `client/scripts/` (et non `client/public/scripts/`), sinon `npm run check` plante.
+3. ~~**Script i18n**~~ : fait, `check-i18n.mjs` est dans `client/scripts/`.
 4. **Marqueurs de la carte** (`config/heroMarkers.ts`) : positions provisoires. Les aligner sur les 4 pays (Bénin, Ghana, Côte d'Ivoire, Sénégal) une fois la carte `map.png` définitive.
 5. **Formulaire d'inscription** : la liste `config/registration.ts` ne propose que AfterCatho, L'Universel et Pélé Vélo. Décider avec Henri-Joël s'il faut proposer aussi les éditions (pays) à venir. Togo (+228) reste l'indicatif par défaut.
 6. **Date des actualités** : le champ `date` de `config/news.ts` n'est affiché nulle part.
