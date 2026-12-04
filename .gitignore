@@ -1,0 +1,12 @@
+# Secrets : ne jamais committer
+.env
+.env.*
+!.env.example
+
+# Dépendances et builds
+node_modules/
+dist/
+
+# Divers
+*.log
+.DS_Store
