@@ -4,7 +4,7 @@ import ImageSlot from '../components/ImageSlot'
 import SectionHeader from '../components/SectionHeader'
 import { testimonials } from '../config/testimonials'
 
-export default function Testimonials() {
+export default function TestimonialsPage() {
   const { t } = useTranslation()
 
   const slides = testimonials.slice(0, 4).map((item) => (

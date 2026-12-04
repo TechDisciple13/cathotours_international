@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import type { Edition } from '../config/edition'
+import type { Edition } from '../config/editions'
 import ImageSlot from './ImageSlot'
 
 export default function EditionCard({ edition, large = false }: { edition: Edition; large?: boolean }) {

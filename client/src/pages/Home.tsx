@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { usePageTitle } from '../hooks/usePageTitle'
-import EditionsSection from '../sections/Editionssection'
+import EditionsSection from '../sections/EditionsSection'
 import Hero from '../sections/Hero'
 import News from '../sections/News'
 import Newsletter from '../sections/Newsletter'

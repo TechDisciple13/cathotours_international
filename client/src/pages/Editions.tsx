@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import EditionCard from '../components/EditionCard'
 import PageHeader from '../components/PageHeader'
-import { editions } from '../config/edition'
+import { editions } from '../config/editions'
 import type { PageDef } from '../config/pages'
 import { usePageTitle } from '../hooks/usePageTitle'
 

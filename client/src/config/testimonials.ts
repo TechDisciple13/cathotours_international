@@ -3,7 +3,7 @@
 // Pour afficher un vrai témoignage validé, renseigner quote, author et role, par exemple :
 //   make(1, 'benin', 1, { quote: '...', author: 'Prénom', role: 'Participant, édition du Bénin' })
 // Les quatre lignes ci-dessous sont des emplacements neutres à remplacer. Les premiers (4 maximum) passent sur l'accueil.
-import { editions, type Edition } from './edition'
+import { editions, type Edition } from './editions'
 import { img } from './images'
 
 export interface Testimonial {

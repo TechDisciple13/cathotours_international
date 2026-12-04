@@ -2,7 +2,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import EditionCard from '../components/EditionCard'
 import SectionHeader from '../components/SectionHeader'
-import { editions } from '../config/edition'
+import { editions } from '../config/editions'
 
 const arrow = 'absolute top-1/3 z-10 flex size-6 items-center justify-center rounded-full bg-white text-ink shadow md:hidden'
 

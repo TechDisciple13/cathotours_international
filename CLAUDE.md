@@ -56,7 +56,7 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 
 ### Reste à corriger (anomalies connues)
 1. ~~**Doublons destinations**~~ : fait (vérifié le 2026-12-04, aucun fichier ni clé `destinations.*` restant).
-2. **Page `/temoignages`** : renommer `pages/Testimonials.tsx` en `pages/TestimonialsPage.tsx` (même nom que `sections/Testimonials.tsx`, source de confusion) et mettre à jour l'import dans `App.tsx`.
+2. ~~**Page `/temoignages`**~~ : fait, renommée `pages/TestimonialsPage.tsx`. Aussi renommés : `config/edition.ts` → `config/editions.ts`, `sections/Editionssection.tsx` → `sections/EditionsSection.tsx`.
 3. ~~**Script i18n**~~ : fait, `check-i18n.mjs` est dans `client/scripts/`.
 4. **Marqueurs de la carte** (`config/heroMarkers.ts`) : positions provisoires. Les aligner sur les 4 pays (Bénin, Ghana, Côte d'Ivoire, Sénégal) une fois la carte `map.png` définitive.
 5. **Formulaire d'inscription** : la liste `config/registration.ts` ne propose que AfterCatho, L'Universel et Pélé Vélo. Décider avec Henri-Joël s'il faut proposer aussi les éditions (pays) à venir. Togo (+228) reste l'indicatif par défaut.
