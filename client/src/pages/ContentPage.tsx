@@ -2,6 +2,7 @@ import { Mail } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import ImageSlot from '../components/ImageSlot'
+import Infoline from '../components/Infoline'
 import PageHeader from '../components/PageHeader'
 import RichText from '../components/RichText'
 import { contactEmail } from '../config/footerLinks'
@@ -28,8 +29,9 @@ export default function ContentPage({ page }: { page: PageDef }) {
             {t('pages.registerCta')}
           </Link>
         )}
+        {page.kind === 'contact' && <Infoline className="mt-8" />}
         {page.kind === 'contact' && (
-          <a href={`mailto:${contactEmail}`} className="mt-8 inline-flex max-w-full items-center gap-2 break-all rounded-2xl bg-brand-orange px-5 py-3 text-xs font-medium text-white hover:brightness-90 md:rounded-full md:px-7 md:text-sm">
+          <a href={`mailto:${contactEmail}`} className="mt-6 inline-flex max-w-full items-center gap-2 break-all rounded-2xl bg-brand-orange px-5 py-3 text-xs font-medium text-white hover:brightness-90 md:rounded-full md:px-7 md:text-sm">
             <Mail className="size-4" aria-hidden="true" />
             {contactEmail}
           </a>

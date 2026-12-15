@@ -1,6 +1,7 @@
 import { ArrowRight, MapPin } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
+import Infoline from '../components/Infoline'
 import PageHeader from '../components/PageHeader'
 import RichText from '../components/RichText'
 import WestAfricaMap from '../components/WestAfricaMap'
@@ -42,6 +43,7 @@ export default function WhereWeAre({ page }: { page: PageDef }) {
               {t('pages.whereWeAre.baseTitle')}
             </h2>
             <div className="text-sm leading-relaxed"><RichText text={t('pages.whereWeAre.baseText')} /></div>
+            <Infoline className="mt-4" />
             <Link to="/contact" className="mt-5 inline-block rounded-full bg-brand-orange px-6 py-2.5 text-[13px] font-medium text-white hover:brightness-90">{t('pages.whereWeAre.contact')}</Link>
           </section>
 
