@@ -369,5 +369,11 @@
     "associateName": "[Associé à compléter]",
     "country": "[Pays à compléter]",
     "photoAlt": "Photo de {{name}}"
+  },
+  "lightbox": {
+    "open": "Agrandir : {{name}}",
+    "close": "Fermer",
+    "zoomIn": "Zoomer",
+    "zoomOut": "Dézoomer"
   }
 }

@@ -1,7 +1,7 @@
 import { Bird, Church, HandHeart, Handshake, Map, MessagesSquare } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import CtaBanner from '../components/CtaBanner'
-import ImageSlot from '../components/ImageSlot'
+import ZoomImage from '../components/ZoomImage'
 import PageHeader from '../components/PageHeader'
 import { img } from '../config/images'
 import type { PageDef } from '../config/pages'
@@ -25,7 +25,7 @@ export default function Commitments({ page }: { page: PageDef }) {
     <>
       <PageHeader breadcrumb={t('register.breadcrumb')} title={title} intro={t('pages.commitments.intro')} />
       <div className="mx-auto max-w-[1440px] px-5 py-8 md:px-10 md:py-12 xl:px-20">
-        <ImageSlot src={img.editionPhoto('ci', 2)} alt={t('pages.commitments.imageAlt')} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
+        <ZoomImage src={img.editionPhoto('ci', 2)} alt={t('pages.commitments.imageAlt')} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
         <ul className="mt-6 grid gap-4 md:mt-10 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
           {items.map(({ key, Icon }) => (
             <li key={key} className="rounded-lg border border-black/5 bg-white p-5 shadow-sm md:p-6">

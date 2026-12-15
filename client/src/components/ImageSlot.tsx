@@ -10,9 +10,11 @@ interface ImageSlotProps {
   sizes?: string
   /** Image visible dès l'ouverture de la page : chargée en priorité. */
   priority?: boolean
+  /** Appelé si le fichier est absent (l'emplacement neutre s'affiche alors). */
+  onFail?: () => void
 }
 
-export default function ImageSlot({ src, alt, label, className = '', objectPosition, sizes = '(min-width: 768px) 50vw, 100vw', priority = false }: ImageSlotProps) {
+export default function ImageSlot({ src, alt, label, className = '', objectPosition, sizes = '(min-width: 768px) 50vw, 100vw', priority = false, onFail }: ImageSlotProps) {
   const [failed, setFailed] = useState(false)
 
   if (failed) {
@@ -34,7 +36,7 @@ export default function ImageSlot({ src, alt, label, className = '', objectPosit
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : undefined}
-      onError={() => setFailed(true)}
+      onError={() => { setFailed(true); onFail?.() }}
       style={objectPosition ? { objectPosition } : undefined}
       className={`object-cover ${className}`}
     />

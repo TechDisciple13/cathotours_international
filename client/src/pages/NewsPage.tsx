@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import ImageSlot from '../components/ImageSlot'
+import ZoomImage from '../components/ZoomImage'
 import NewsDate from '../components/NewsDate'
 import PageHeader from '../components/PageHeader'
 import { articles } from '../config/news'
@@ -22,7 +22,7 @@ export default function NewsPage({ page }: { page: PageDef }) {
           return (
             <li key={a.key} className={featured ? 'md:col-span-full' : ''}>
               <article className={`h-full overflow-hidden rounded-lg border border-black/5 bg-white shadow-sm ${featured ? 'lg:grid lg:grid-cols-2' : ''}`}>
-                <ImageSlot src={a.image} alt={t('news.imageAlt', { title: name })} label="Image à fournir" priority={featured} sizes={featured ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw'} className={`w-full ${featured ? 'aspect-square lg:aspect-auto lg:h-full' : 'aspect-[3/2]'}`} />
+                <ZoomImage src={a.image} alt={t('news.imageAlt', { title: name })} label="Image à fournir" priority={featured} sizes={featured ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw'} className={`w-full ${featured ? 'aspect-square lg:aspect-auto lg:h-full' : 'aspect-[3/2]'}`} />
                 <div className={featured ? 'p-5 md:p-8' : 'p-5'}>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded bg-brand-green px-2 py-0.5 text-[11px] text-white">{t(`news.categories.${a.category}`)}</span>

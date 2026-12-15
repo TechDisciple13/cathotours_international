@@ -303,5 +303,11 @@
     "associateName": "[Associate to be completed]",
     "country": "[Country to be completed]",
     "photoAlt": "Photo of {{name}}"
+  },
+  "lightbox": {
+    "open": "Enlarge: {{name}}",
+    "close": "Close",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out"
   }
 }

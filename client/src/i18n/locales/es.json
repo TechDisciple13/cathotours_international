@@ -303,5 +303,11 @@
     "associateName": "[Asociado por completar]",
     "country": "[País por completar]",
     "photoAlt": "Foto de {{name}}"
+  },
+  "lightbox": {
+    "open": "Ampliar: {{name}}",
+    "close": "Cerrar",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar"
   }
 }

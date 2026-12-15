@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
-import ImageSlot from '../components/ImageSlot'
+import ZoomImage from '../components/ZoomImage'
 import PageHeader from '../components/PageHeader'
 import RichText from '../components/RichText'
 import TestimonialCard from '../components/TestimonialCard'
@@ -20,6 +20,7 @@ export default function Edition() {
   if (!edition) return <NotFound />
   const own = testimonials.filter((x) => x.edition === edition.key)
   const shown = own.slice(0, 2)
+  const photos = Array.from({ length: PHOTOS_PER_EDITION }, (_, i) => ({ src: img.editionPhoto(edition.code, i + 1), alt: t('editions.photoAlt', { name, n: i + 1 }) }))
   // Présentation propre au pays si elle existe (editions.about.<clé>), sinon texte générique
   const intro = t(`editions.about.${edition.key}.intro`, { defaultValue: t('editions.intro', { name }) })
   const about = t(`editions.about.${edition.key}.body`, { defaultValue: '' })
@@ -29,7 +30,7 @@ export default function Edition() {
       <PageHeader breadcrumb={t('register.breadcrumb')} title={name} intro={highlight(intro)} />
       <div className="mx-auto max-w-[1440px] px-5 py-8 md:px-10 md:py-12 xl:px-20">
         <div className="relative">
-          <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
+          <ZoomImage src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
           {edition.soon && <span className="absolute left-3 top-3 rounded-full bg-brand-orange px-3 py-1 text-xs font-medium text-white">{t('editions.soon')}</span>}
         </div>
 
@@ -48,9 +49,9 @@ export default function Edition() {
         <section className="mt-8 md:mt-12">
           <h2 className="text-lg font-semibold text-brand-green md:text-2xl">{t('editions.gallery')}</h2>
           <ul className="mt-4 grid grid-cols-2 gap-3 md:mt-6 md:grid-cols-4 md:gap-5">
-            {Array.from({ length: PHOTOS_PER_EDITION }, (_, i) => i + 1).map((n) => (
-              <li key={n}>
-                <ImageSlot src={img.editionPhoto(edition.code, n)} alt={t('editions.photoAlt', { name, n })} label={t('editions.photoLabel')} sizes="(min-width: 768px) 25vw, 50vw" className="aspect-[4/3] w-full rounded-lg" />
+            {photos.map((p, i) => (
+              <li key={p.src}>
+                <ZoomImage src={p.src} alt={p.alt} group={photos} index={i} label={t('editions.photoLabel')} sizes="(min-width: 768px) 25vw, 50vw" className="aspect-[4/3] w-full rounded-lg" />
               </li>
             ))}
           </ul>

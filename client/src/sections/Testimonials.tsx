@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import DotsCarousel from '../components/DotsCarousel'
 import ImageSlot from '../components/ImageSlot'
 import SectionHeader from '../components/SectionHeader'
+import ZoomImage from '../components/ZoomImage'
 import { testimonials } from '../config/testimonials'
 import { highlight } from '../utils/highlight'
 
@@ -22,7 +23,7 @@ export default function Testimonials() {
           </div>
         </div>
       </figure>
-      <ImageSlot src={item.image} alt={t('testimonials.imageAlt')} label="Image à fournir" className="aspect-[19/4] w-full rounded-lg md:aspect-auto md:h-full md:min-h-44" />
+      <ZoomImage src={item.image} alt={t('testimonials.imageAlt')} label="Image à fournir" className="aspect-[19/4] w-full rounded-lg md:aspect-auto md:h-full md:min-h-44" />
     </div>
   ))
 
