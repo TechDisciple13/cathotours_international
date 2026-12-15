@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
+    "images": "node scripts/compress-images.mjs",
     "i18n:check": "node scripts/check-i18n.mjs",
     "check": "tsc -b && npm run lint && npm run i18n:check"
   },
@@ -28,6 +29,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.88.0",
+    "sharp": "^0.35.6",
     "typescript": "~6.0.3",
     "vite": "^8.3.4"
   }

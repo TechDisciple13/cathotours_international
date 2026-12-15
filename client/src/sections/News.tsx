@@ -27,7 +27,7 @@ export default function News() {
         <ul className="flex flex-col divide-y divide-black/5 md:justify-between">
           {articles.map((a, i) => (
             <li key={a.key} className={`flex gap-3 py-2.5 first:pt-0 md:gap-4 md:py-4 ${i === 0 ? 'md:hidden' : ''} ${i === 1 ? 'md:pt-0' : ''}`}>
-              <ImageSlot src={a.image} alt={t('news.imageAlt', { title: title(a.key) })} label="Image" className="aspect-[3/2] w-[92px] shrink-0 rounded-md md:w-40" />
+              <ImageSlot src={a.image} alt={t('news.imageAlt', { title: title(a.key) })} label="Image" sizes="160px" className="aspect-[3/2] w-[92px] shrink-0 rounded-md md:w-40" />
               <div>
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                   <span className="rounded bg-surface px-1.5 py-0.5 text-[9px] text-ink/70 md:text-[10px]">{t(`news.categories.${a.category}`)}</span>

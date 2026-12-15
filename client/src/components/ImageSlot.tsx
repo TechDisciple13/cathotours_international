@@ -6,9 +6,13 @@ interface ImageSlotProps {
   label: string
   className?: string
   objectPosition?: string
+  /** Largeur affichée (attribut HTML sizes), pour choisir entre la version 640 px et la version 1600 px. */
+  sizes?: string
+  /** Image visible dès l'ouverture de la page : chargée en priorité. */
+  priority?: boolean
 }
 
-export default function ImageSlot({ src, alt, label, className = '', objectPosition }: ImageSlotProps) {
+export default function ImageSlot({ src, alt, label, className = '', objectPosition, sizes = '(min-width: 768px) 50vw, 100vw', priority = false }: ImageSlotProps) {
   const [failed, setFailed] = useState(false)
 
   if (failed) {
@@ -25,9 +29,11 @@ export default function ImageSlot({ src, alt, label, className = '', objectPosit
 
   return (
     <img
+      {...(src.endsWith('.webp') && { srcSet: `${src.replace(/\.webp$/, '-sm.webp')} 640w, ${src} 1600w`, sizes })}
       src={src}
       alt={alt}
-      loading="lazy"
+      loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : undefined}
       onError={() => setFailed(true)}
       style={objectPosition ? { objectPosition } : undefined}
       className={`object-cover ${className}`}

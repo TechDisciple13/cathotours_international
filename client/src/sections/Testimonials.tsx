@@ -11,7 +11,7 @@ export default function Testimonials() {
     <div key={item.id} className="grid gap-4 md:grid-cols-2 md:gap-6">
       <figure className="flex flex-col justify-center rounded-lg border border-black/5 bg-white p-3 shadow-sm md:p-6">
         <div className="flex items-center gap-4">
-          <ImageSlot src={item.avatar} alt={t('testimonials.avatarAlt')} label="Photo" className="size-14 shrink-0 rounded-full md:size-[120px]" />
+          <ImageSlot src={item.avatar} alt={t('testimonials.avatarAlt')} label="Photo" sizes="120px" className="size-14 shrink-0 rounded-full md:size-[120px]" />
           <div>
             <blockquote className="text-xs text-ink/80 md:text-[15px]">{item.quote ?? t('testimonials.quote')}</blockquote>
             <figcaption className="mt-2 text-[10px] md:text-xs">

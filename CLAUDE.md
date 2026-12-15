@@ -27,10 +27,10 @@ Les consignes de projet plus anciennes parlent d'une "Phase 1 : accueil statique
 - Pays : `config/editions.ts` (clé, slug, code court `bn`, `gh`, `ci`, `sn`).
 
 ## Images
-Tout est centralisé dans `config/images.ts`, noms courts, dossier `client/public/assets/images/`, extension `.jpg` (variable `PHOTO_EXT`).
+Tout est centralisé dans `config/images.ts`, noms courts, dossier `client/public/assets/images/`. Déposer les photos en `.jpg`, puis lancer `cd client && npm run images` : le site affiche les `.webp` générés (`<nom>.webp` 1600 px max, `<nom>-sm.webp` 640 px max, moins de 250 Ko). Sans cette commande, une nouvelle photo ne s'affiche pas.
 - Accueil : `logo.png`, `map.png`, `h1.jpg` à `h3.jpg` (hero), `n1.jpg` à `n4.jpg` (actualités).
 - Par pays, dans `editions/<code>/` : `cover.jpg`, `1.jpg` à `8.jpg` (photos phares), `t1.jpg`... (portrait rond d'un témoignage), `s1.jpg`... (grande image d'un témoignage, utilisée par le carrousel de l'accueil).
-- Fichiers lourds : `h1.jpg` et `h2.jpg` dépassent 600 Ko. Objectif : WebP, moins de 250 Ko, largeur max 1600 px. Prévoir un script de compression.
+- Les `.jpg` d'origine restent dans le dossier mais ne sont plus affichés.
 - Les logos partenaires (`partenaire-N.png`) et les bannières de pages (`page-<id>.jpg`) gardent encore leurs anciens noms.
 
 ## Témoignages
@@ -38,7 +38,7 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 `make(id, 'benin', n, { quote, author, role })` où `n` est le numéro d'image dans le dossier du pays. L'ordre compte : les 4 premiers alimentent le carrousel de l'accueil. 6 témoignages réels attendus (2 par pays), à intégrer quand Henri-Joël les fournit, avec l'accord des personnes. Les textes sont pour l'instant monolingues.
 
 ## Actualités
-`config/news.ts` (catégorie, image, date) et `news.items.<clé>` dans les fichiers de langue (titre, extrait pour `n1` seulement). Le champ `date` n'est pas encore affiché.
+`config/news.ts` (catégorie, image, date) et `news.items.<clé>` dans les fichiers de langue (titre, extrait pour `n1` seulement). Le champ `date` s'affiche dès qu'il est renseigné.
 
 ## Informations fixes
 - Email de contact : `photo26.cathoursinternational@gmail.com` (sans "t" après "cath"). Corrigé dans `config/footerLinks.ts` et `fr.json`. À vérifier aussi dans `server/.env` (`NOTIFY_EMAIL`, `SMTP_USER`).
@@ -63,12 +63,12 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 6. ~~**Date des actualités**~~ : fait, composant `NewsDate` (format selon la langue). Rien ne s'affiche tant que `date` vaut `null` dans `config/news.ts` (format `AAAA-MM-JJ`).
 7. **Témoignages multilingues** : les textes saisis dans `testimonials.ts` ne sont pas traduits. Décider s'ils migrent vers les fichiers de langue.
 8. **Ancienne documentation** : `README.md` et les consignes de projet mentionnent `navLinks.js`, la "Phase 1" et la redirection `/pelerinage`. À mettre à jour ou supprimer.
-9. **Images lourdes** : `h1.jpg` et `h2.jpg` (690 Ko et 1,5 Mo). Convertir en WebP, moins de 250 Ko.
+9. ~~**Images lourdes**~~ : fait, toutes les photos sont converties en WebP (script `client/scripts/compress-images.mjs`).
 
 ### Reste à faire : frontend
 1. Intégrer les 6 témoignages réels (texte, auteur, rôle, pays), 2 par pays, avec l'accord des personnes.
 2. Déposer toutes les images (liste dans l'inventaire Word) : `h3`, `n1` à `n4`, 4 `cover`, galeries `1` à `8` du Bénin, du Ghana et de la Côte d'Ivoire, portraits `t` et grandes images `s`. Puis logos partenaires (8) et bannières des pages de contenu (`page-<id>.jpg`, 16).
-3. Script de compression des images (WebP, plusieurs largeurs), chargement prioritaire du hero, chargement différé du reste.
+3. ~~Script de compression, chargement prioritaire du hero, différé du reste~~ : fait. Reste `logo.png` (2765 px de large, à réduire).
 4. Blocs réutilisables pour les pages de contenu : texte et image, liste de cartes, frise chronologique, grille de personnes.
 5. Textes de l'accueil (hero, éditions, actualités, newsletter).
 6. Pages de contenu dans cet ordre : Notre histoire, Rencontrer l'équipe, Membres et associés, Nos engagements, Volontarisme, Prix de la paix, Impact ecclésial, Programme régional, Le tourisme, AfterCatho, L'Universel, Pélé Vélo, Où sommes-nous, Contact, Partenaires. Contenus fournis par Henri-Joël, aucun fait inventé.

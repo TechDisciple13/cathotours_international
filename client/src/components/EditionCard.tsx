@@ -9,7 +9,7 @@ export default function EditionCard({ edition, large = false }: { edition: Editi
   return (
     <Link to={edition.path} className="group block h-full overflow-hidden rounded-lg border border-black/5 bg-white shadow-sm focus-visible:outline-2 focus-visible:outline-brand-green">
       <div className="relative">
-        <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" className={`w-full ${large ? 'aspect-[16/10]' : 'aspect-[16/9] md:aspect-[8/5]'}`} />
+        <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" sizes={large ? '(min-width: 1280px) 25vw, (min-width: 640px) 50vw, 100vw' : '(min-width: 768px) 25vw, 60vw'} className={`w-full ${large ? 'aspect-[16/10]' : 'aspect-[16/9] md:aspect-[8/5]'}`} />
         {edition.soon && <span className="absolute left-2 top-2 rounded-full bg-brand-orange px-2.5 py-0.5 text-[10px] font-medium text-white md:text-xs">{t('editions.soon')}</span>}
       </div>
       <div className={large ? 'p-4 md:p-5' : 'p-2.5 md:p-4'}>

@@ -44,18 +44,24 @@ export default function Hero() {
             src={img.hero[0]}
             alt={t('hero.imageAlt.group')}
             label="Image 1 à fournir"
+            priority
+            sizes="(min-width: 768px) 20vw, 42vw"
             className="absolute left-[40%] top-[26%] w-[30%] aspect-[1.25] rounded-md shadow-md md:left-[52%] md:top-[4%] md:w-[32%] md:aspect-[1.45] md:rounded-lg"
           />
           <ImageSlot
             src={img.hero[1]}
             alt={t('hero.imageAlt.culture')}
             label="Image 2 à fournir"
+            priority
+            sizes="(min-width: 768px) 20vw, 42vw"
             className="absolute left-[4%] top-[55%] w-[40%] aspect-[1.4] rounded-md shadow-md md:left-[35%] md:top-[56%] md:w-[30%] md:aspect-[1.25] md:rounded-lg"
           />
           <ImageSlot
             src={img.hero[2]}
             alt={t('hero.imageAlt.landmark')}
             label="Image 3 à fournir"
+            priority
+            sizes="(min-width: 768px) 20vw, 42vw"
             className="absolute left-[48%] top-[53%] w-[42%] aspect-[1.4] rounded-md shadow-md md:left-[68%] md:top-[38%] md:w-[28%] md:aspect-square md:rounded-lg"
           />
         </div>

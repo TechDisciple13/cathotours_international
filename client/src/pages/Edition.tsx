@@ -25,7 +25,7 @@ export default function Edition() {
       <PageHeader breadcrumb={t('register.breadcrumb')} title={name} intro={highlight(t('editions.intro', { name }))} />
       <div className="mx-auto max-w-[1440px] px-5 py-8 md:px-10 md:py-12 xl:px-20">
         <div className="relative">
-          <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
+          <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
           {edition.soon && <span className="absolute left-3 top-3 rounded-full bg-brand-orange px-3 py-1 text-xs font-medium text-white">{t('editions.soon')}</span>}
         </div>
 
@@ -41,7 +41,7 @@ export default function Edition() {
           <ul className="mt-4 grid grid-cols-2 gap-3 md:mt-6 md:grid-cols-4 md:gap-5">
             {Array.from({ length: PHOTOS_PER_EDITION }, (_, i) => i + 1).map((n) => (
               <li key={n}>
-                <ImageSlot src={img.editionPhoto(edition.code, n)} alt={t('editions.photoAlt', { name, n })} label={t('editions.photoLabel')} className="aspect-[4/3] w-full rounded-lg" />
+                <ImageSlot src={img.editionPhoto(edition.code, n)} alt={t('editions.photoAlt', { name, n })} label={t('editions.photoLabel')} sizes="(min-width: 768px) 25vw, 50vw" className="aspect-[4/3] w-full rounded-lg" />
               </li>
             ))}
           </ul>

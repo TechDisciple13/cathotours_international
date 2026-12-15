@@ -1,9 +1,10 @@
 // Noms d'images courts, centralisés ici : un seul endroit à modifier si un nom ou un format change.
+// Déposer les photos en .jpg puis lancer `npm run images` : crée <nom>.webp et <nom>-sm.webp (640 px), affichés par le site.
 // Tous les fichiers se déposent dans client/public/assets/images/
 //   logo.png  map.png  h1.jpg h2.jpg h3.jpg  n1..n4.jpg
 //   editions/<code>/cover.jpg, 1.jpg à 8.jpg, t1.jpg.. (portraits), s1.jpg.. (grandes images)   (code : bn, gh, ci, sn)
 const BASE = '/assets/images'
-export const PHOTO_EXT = 'jpg' // passer à 'webp' une fois les images converties
+export const PHOTO_EXT = 'webp'
 
 export const img = {
   logo: `${BASE}/logo.png`,
