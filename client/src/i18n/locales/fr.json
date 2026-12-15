@@ -7,7 +7,8 @@
     "close": "Fermer le menu",
     "mainNav": "Navigation principale",
     "mobileNav": "Navigation mobile",
-    "breadcrumb": "Fil d'Ariane"
+    "breadcrumb": "Fil d'Ariane",
+    "email": "E-mail"
   },
   "nav": {
     "register": "S'inscrire",
@@ -353,6 +354,9 @@
       "baseText": "Lomé, Togo\n[Adresse à compléter]",
       "contact": "Nous contacter",
       "see": "Voir l'édition"
+    },
+    "contact": {
+      "intro": "Une question sur une édition, une préinscription ou un partenariat ? Appelez-nous ou écrivez-nous."
     }
   },
   "people": {

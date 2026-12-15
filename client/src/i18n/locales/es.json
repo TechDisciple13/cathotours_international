@@ -7,7 +7,8 @@
     "close": "Cerrar el menú",
     "mainNav": "Navegación principal",
     "mobileNav": "Navegación móvil",
-    "breadcrumb": "Ruta de navegación"
+    "breadcrumb": "Ruta de navegación",
+    "email": "Correo electrónico"
   },
   "nav": {
     "register": "Inscribirse",
@@ -287,6 +288,9 @@
       "baseText": "Lomé, Togo\n[Dirección por completar]",
       "contact": "Contáctanos",
       "see": "Ver la edición"
+    },
+    "contact": {
+      "intro": "¿Tienes una pregunta sobre una edición, una preinscripción o una colaboración? Llámanos o escríbenos."
     }
   },
   "people": {

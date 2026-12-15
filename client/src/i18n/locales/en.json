@@ -7,7 +7,8 @@
     "close": "Close menu",
     "mainNav": "Main navigation",
     "mobileNav": "Mobile navigation",
-    "breadcrumb": "Breadcrumb"
+    "breadcrumb": "Breadcrumb",
+    "email": "Email"
   },
   "nav": {
     "register": "Register",
@@ -287,6 +288,9 @@
       "baseText": "Lomé, Togo\n[Address to be completed]",
       "contact": "Contact us",
       "see": "See the edition"
+    },
+    "contact": {
+      "intro": "A question about an edition, a pre-registration or a partnership? Call us or write to us."
     }
   },
   "people": {
