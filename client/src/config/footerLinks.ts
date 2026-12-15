@@ -14,9 +14,9 @@ export const activityLinks: FooterLink[] = [
 ]
 export const legalLinks: FooterLink[] = [{ key: 'privacy', href: '/politique-de-confidentialite' }, { key: 'notices', href: '/mentions-legales' }]
 export const contactEmail = 'photo26.cathoursinternational@gmail.com'
-// Infoline (affiche officielle 2026). Le numéro français de l'affiche est incomplet (8 chiffres) : à ajouter une fois confirmé,
-// par exemple { iso: 'FR', number: '+33 ...' }
+// Infoline (affiches officielles 2026 et Sénégal 2027)
 export const infoline = [
   { iso: 'TG', number: '+228 91 91 01 45' },
   { iso: 'CI', number: '+225 07 49 61 46 81' },
+  { iso: 'FR', number: '+33 7 49 47 68 16' },
 ]

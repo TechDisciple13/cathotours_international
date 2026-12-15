@@ -7,6 +7,7 @@ import Editions from './pages/Editions'
 import { pages, type PageDef } from './config/pages'
 import Home from './pages/Home'
 import Members from './pages/Members'
+import NewsPage from './pages/NewsPage'
 import NotFound from './pages/NotFound'
 import Partners from './pages/Partners'
 import Privacy from './pages/Privacy'
@@ -15,7 +16,7 @@ import Team from './pages/Team'
 import TestimonialsPage from './pages/TestimonialsPage'
 import WhereWeAre from './pages/WhereWeAre'
 
-const views = { editions: Editions, testimonials: TestimonialsPage, team: Team, members: Members, commitments: Commitments, whereWeAre: WhereWeAre, contact: ContentPage }
+const views = { editions: Editions, testimonials: TestimonialsPage, team: Team, members: Members, commitments: Commitments, whereWeAre: WhereWeAre, news: NewsPage, contact: ContentPage }
 
 function PageView({ page }: { page: PageDef }) {
   const View = page.kind ? views[page.kind] : ContentPage

@@ -6,7 +6,7 @@ export interface PageDef {
   id: string
   path: string
   titleKey: string
-  kind?: 'editions' | 'contact' | 'testimonials' | 'team' | 'members' | 'commitments' | 'whereWeAre'
+  kind?: 'editions' | 'contact' | 'testimonials' | 'team' | 'members' | 'commitments' | 'whereWeAre' | 'news'
   event?: string
 }
 
@@ -26,7 +26,7 @@ export const pages: PageDef[] = [
   { id: 'aftercatho', path: '/activites/aftercatho', titleKey: 'nav.items.aftercatho', event: 'AfterCatho' },
   { id: 'universel', path: '/activites/universel', titleKey: 'nav.items.universel', event: "L'Universel" },
   { id: 'peleVelo', path: '/activites/pele-velo', titleKey: 'nav.items.peleVelo', event: 'Pélé Vélo' },
-  { id: 'news', path: '/actualites', titleKey: 'news.title' },
+  { id: 'news', path: '/actualites', titleKey: 'news.title', kind: 'news' },
   { id: 'contact', path: '/contact', titleKey: 'footer.links.contact', kind: 'contact' },
   { id: 'legal', path: '/mentions-legales', titleKey: 'footer.legal.notices' },
 ]

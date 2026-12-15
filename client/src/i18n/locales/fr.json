@@ -91,10 +91,10 @@
     "items": {
       "n1": {
         "title": "CathoTours International met le cap sur le Sénégal : une aventure culturelle, spirituelle et humaine du 19 au 27 juillet 2027",
-        "excerpt": "Fidèle à sa vision, CathoTours International entend faire de ce rendez-vous un espace de rencontre, d'ouverture et de fraternité. Au-delà des destinations visitées, l'initiative met l'accent sur les relations humaines, le partage d'expériences et la découverte interculturelle. Cette démarche s'inscrit dans la vision de l'organisation : promouvoir un tourisme qui rassemble, éduque et rapproche les peuples, tout en donnant aux participants l'occasion de vivre des moments forts sur les plans humain, culturel et spirituel.Les préinscriptions sont ouvertes. Les personnes intéressées peuvent dès à présent manifester leur intérêt pour cette aventure en procédant à une préinscription fixée à 50 000 F CFA.La date limite annoncée pour les préinscriptions est le 15 décembre 2026."
+        "excerpt": "Fidèle à sa vision, CathoTours International entend faire de ce rendez-vous un espace de rencontre, d'ouverture et de fraternité. Au-delà des destinations visitées, l'initiative met l'accent sur les relations humaines, le partage d'expériences et la découverte interculturelle. Cette démarche s'inscrit dans la vision de l'organisation : promouvoir un tourisme qui rassemble, éduque et rapproche les peuples, tout en donnant aux participants l'occasion de vivre des moments forts sur les plans humain, culturel et spirituel. Les préinscriptions sont ouvertes. Les personnes intéressées peuvent dès à présent manifester leur intérêt pour cette aventure en procédant à une préinscription fixée à 50 000 F CFA. La date limite annoncée pour les préinscriptions est le 15 décembre 2026."
       },
       "n2": {
-        "title": "Visite du port of Cotonou et de la ville de Ouidah : une immersion dans l'histoire et la culture béninoises"
+        "title": "Visite du port de Cotonou et de la ville de Ouidah : une immersion dans l'histoire et la culture béninoises"
       },
       "n3": {
         "title": "Remise de l'attestation de reconnaissance de l'impact ecclésial et interreligieux en Côte d'Ivoire : un moment de gratitude et de célébration"
@@ -357,6 +357,9 @@
     },
     "contact": {
       "intro": "Une question sur une édition, une préinscription ou un partenariat ? Appelez-nous ou écrivez-nous."
+    },
+    "news": {
+      "intro": "Voyages, rencontres et temps forts : suivez la vie de Catho Tours International."
     }
   },
   "people": {
