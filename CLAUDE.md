@@ -59,7 +59,7 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 2. ~~**Page `/temoignages`**~~ : fait, renommée `pages/TestimonialsPage.tsx`. Aussi renommés : `config/edition.ts` → `config/editions.ts`, `sections/Editionssection.tsx` → `sections/EditionsSection.tsx`.
 3. ~~**Script i18n**~~ : fait, `check-i18n.mjs` est dans `client/scripts/`.
 4. **Marqueurs de la carte** (`config/heroMarkers.ts`) : positions provisoires. Les aligner sur les 4 pays (Bénin, Ghana, Côte d'Ivoire, Sénégal) une fois la carte `map.png` définitive.
-5. **Formulaire d'inscription** : la liste `config/registration.ts` ne propose que AfterCatho, L'Universel et Pélé Vélo. Décider avec Henri-Joël s'il faut proposer aussi les éditions (pays) à venir. Togo (+228) reste l'indicatif par défaut.
+5. ~~**Formulaire d'inscription**~~ : fait, « Sénégal 2027 » ajouté. La liste existe à deux endroits à garder identiques : `client/src/config/registration.ts` et `EVENTS` dans `server/src/validation.js` (un test le vérifie). Togo (+228) reste l'indicatif par défaut.
 6. ~~**Date des actualités**~~ : fait, composant `NewsDate` (format selon la langue). Rien ne s'affiche tant que `date` vaut `null` dans `config/news.ts` (format `AAAA-MM-JJ`).
 7. **Témoignages multilingues** : les textes saisis dans `testimonials.ts` ne sont pas traduits. Décider s'ils migrent vers les fichiers de langue.
 8. **Ancienne documentation** : `README.md` et les consignes de projet mentionnent `navLinks.js`, la "Phase 1" et la redirection `/pelerinage`. À mettre à jour ou supprimer.

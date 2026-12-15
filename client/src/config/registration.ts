@@ -6,7 +6,13 @@ export const countries = [
   { iso: 'ES', code: '+34' }, { iso: 'IT', code: '+39' }, { iso: 'CA', code: '+1' },
 ] as const
 
-// Événements proposés : à confirmer avec la liste officielle.
-export const events = ['AfterCatho', "L'Universel", 'Pélé Vélo'] as const
+// Événements proposés. `value` est enregistré et envoyé par e-mail : il doit exister aussi dans EVENTS (server/src/validation.js).
+// `labelKey` (facultatif) : libellé traduit affiché dans la liste, sinon `value` est affiché.
+export const events: { value: string; labelKey?: string }[] = [
+  { value: 'Sénégal 2027', labelKey: 'register.events.senegal2027' },
+  { value: 'AfterCatho' },
+  { value: "L'Universel" },
+  { value: 'Pélé Vélo' },
+]
 
 export const sizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'] as const

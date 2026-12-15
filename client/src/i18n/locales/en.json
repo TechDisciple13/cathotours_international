@@ -165,6 +165,9 @@
     "email": "E-mail address",
     "event": "Event",
     "eventPlaceholder": "Choose an event",
+    "events": {
+      "senegal2027": "Senegal, 19 to 27 July 2027"
+    },
     "select": "Choose",
     "channel": "Confirmation channel",
     "channelEmail": "E-mail",
@@ -192,7 +195,7 @@
   "seo": {
     "home": "Catho Tours International: tourism, faith and fraternity in Africa. Trips, intercultural encounters and youth mobility.",
     "partners": "Discover the partners of Catho Tours International, who support tourism, faith and fraternity in Africa.",
-    "register": "Pre-register for a Catho Tours International event: AfterCatho, L'Universel or Pélé Vélo.",
+    "register": "Pre-register for a Catho Tours International event: Senegal 2027, AfterCatho, L'Universel or Pélé Vélo.",
     "privacy": "Privacy policy of Catho Tours International: data collected, purposes, retention and your rights."
   },
   "privacy": {

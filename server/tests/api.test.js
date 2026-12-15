@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process'
 import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
+import { EVENTS } from '../src/validation.js'
 import { after, before, describe, test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
@@ -109,4 +110,12 @@ describe('Limitation de débit', () => {
     assert.deepEqual(codes.slice(0, 10), Array(10).fill(201))
     assert.equal(codes[11], 429)
   })
+})
+
+test('événements : même liste dans le formulaire et sur le serveur, Sénégal 2027 accepté', async () => {
+  const source = await readFile(new URL('../../client/src/config/registration.ts', import.meta.url), 'utf8')
+  const list = source.slice(source.indexOf('export const events'))
+  const clientValues = [...list.matchAll(/\{ value: (['"])(.*?)\1/g)].map((m) => m[2])
+  assert.deepEqual(clientValues, EVENTS)
+  assert.ok(EVENTS.includes('Sénégal 2027'))
 })

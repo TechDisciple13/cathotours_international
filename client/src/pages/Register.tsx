@@ -47,7 +47,7 @@ export default function Register() {
   usePageTitle(t('register.title'), t('seo.register'))
   const [params] = useSearchParams()
   const preset = params.get('event') ?? ''
-  const [values, setValues] = useState<Values>(() => ({ ...initial, event: (events as readonly string[]).includes(preset) ? preset : '' }))
+  const [values, setValues] = useState<Values>(() => ({ ...initial, event: events.some((ev) => ev.value === preset) ? preset : '' }))
   const [touched, setTouched] = useState<Partial<Record<Key, boolean>>>({})
   const [submitted, setSubmitted] = useState(false)
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
@@ -119,7 +119,7 @@ export default function Register() {
             <Row id="event" label={t('register.event')} error={msg('event')}>
               <select {...props('event')}>
                 <option value="">{t('register.eventPlaceholder')}</option>
-                {events.map((ev) => <option key={ev} value={ev}>{ev}</option>)}
+                {events.map((ev) => <option key={ev.value} value={ev.value}>{ev.labelKey ? t(ev.labelKey) : ev.value}</option>)}
               </select>
             </Row>
           </div>

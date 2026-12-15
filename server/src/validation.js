@@ -1,4 +1,5 @@
-export const EVENTS = ['AfterCatho', "L'Universel", 'Pélé Vélo']
+// Doit rester identique aux `value` de client/src/config/registration.ts
+export const EVENTS = ['Sénégal 2027', 'AfterCatho', "L'Universel", 'Pélé Vélo']
 const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL']
 const LANGS = ['fr', 'en', 'es', 'it']
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
