@@ -35,7 +35,7 @@ Tout est centralisé dans `config/images.ts`, noms courts, dossier `client/publi
 
 ## Témoignages
 Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
-`make(id, 'benin', n, { quote, author, role })` où `n` est le numéro d'image dans le dossier du pays. L'ordre compte : les 4 premiers alimentent le carrousel de l'accueil. 6 témoignages réels attendus (2 par pays), à intégrer quand Henri-Joël les fournit, avec l'accord des personnes. Les textes sont pour l'instant monolingues.
+`make(id, 'benin', n, { quote, author, role })` où `n` est le numéro d'image dans le dossier du pays. L'ordre compte : les 4 premiers alimentent le carrousel de l'accueil. Les lignes `sample(...)` sont des exemples provisoires, signalés « [Exemple à remplacer] » à l'écran : à remplacer par de vrais témoignages avant la mise en ligne, avec l'accord des personnes. Seul celui d'Alain a été fourni. Les textes sont pour l'instant monolingues.
 
 ## Actualités
 `config/news.ts` (catégorie, image, date) et `news.items.<clé>` dans les fichiers de langue (titre, extrait pour `n1` seulement). Le champ `date` s'affiche dès qu'il est renseigné.
@@ -48,7 +48,11 @@ Un seul fichier : `config/testimonials.ts`. Une ligne par témoignage :
 ### Fait (vérifié par tsc, oxlint, i18n:check et build)
 - Restructure éditions : 4 pays, page `/editions`, page pays `/editions/:slug`, section d'accueil `EditionsSection`, composant `EditionCard`.
 - Menu corrigé (`navLinks.ts`), badge "Bientôt" sur le Sénégal, footer ajusté.
-- Page `/temoignages` avec filtres par pays, composant `TestimonialCard`.
+- Page `/temoignages` avec filtres par pays, composant `TestimonialCard` (rétablie le 2026-12-15, elle avait été écrasée par une copie du carrousel d'accueil).
+- Présentation de la Côte d'Ivoire (`editions.about.cotedivoire`), d'après le programme officiel 2026. Même principe pour les autres pays : `editions.about.<clé>.intro` et `.body`.
+- Pages `/equipe` et `/membres` : structure prête, personnes à renseigner dans `config/people.ts`.
+- Page `/engagements` : six engagements rédigés d'après le programme 2026, à valider par Henri-Joël.
+- Page `/ou-sommes-nous` : carte SVG (`components/WestAfricaMap.tsx`, tracés dans `config/westAfrica.ts`), adresse à compléter.
 - Images : noms courts centralisés dans `config/images.ts`.
 - Traductions FR, EN, ES, IT à jour pour les éditions et les témoignages. Togo retiré, Sénégal ajouté.
 - Email de contact corrigé (footer et `fr.json`).

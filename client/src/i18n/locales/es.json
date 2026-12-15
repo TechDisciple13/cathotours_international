@@ -69,7 +69,13 @@
     "seeMore": "Ver más testimonios",
     "intro": "Descubra los momentos destacados de nuestra edición: {{name}}. [Presentación por completar]",
     "soonTitle": "Próxima edición",
-    "soonText": "Esta edición llegará pronto. La página está lista: las fotos y los testimonios se añadirán cuando la edición se haya celebrado."
+    "soonText": "Esta edición llegará pronto. La página está lista: las fotos y los testimonios se añadirán cuando la edición se haya celebrado.",
+    "about": {
+      "cotedivoire": {
+        "intro": "Del 12 al 18 de agosto de 2026, nuestra tercera edición nos llevó a Abiyán, Assinie y Yamusukro: siete días de descubrimiento, oración y encuentros en torno a la paz.",
+        "body": "## Tres ciudades, un mismo impulso\nEl viaje comienza con un encuentro y una misa, antes de emprender el camino hacia Abiyán. Allí, las delegaciones presentan sus países, comparten una comida marfileña y celebran juntas en la capilla de los Hermanos Menores Capuchinos de Angré.\nEn Assinie, la jornada de turismo solidario se vive con los jóvenes de la parroquia, en torno a una enseñanza: «Ser artesano de paz en la vida cotidiana». En Yamusukro, la visita a la basílica de Nuestra Señora de la Paz se acompaña de una celebración interreligiosa por la paz.\nDe vuelta en Abiyán, el programa reúne la misa dominical en la catedral de San Pablo, una velada tradicional, la consagración en el santuario mariano y una donación a los huérfanos.\n## El programa, día a día\n- 12 de agosto: encuentro, misa y salida hacia Abiyán\n- 13 de agosto: acogida, foro de las delegaciones y visita patrimonial en Abiyán\n- 14 de agosto: turismo solidario por la paz en Assinie\n- 15 de agosto: basílica, celebración interreligiosa y procesión mariana en Yamusukro\n- 16 de agosto: catedral de San Pablo y velada tradicional en Abiyán\n- 17 de agosto: santuario mariano, donación a los huérfanos y Palacio de la Cultura\n- 18 de agosto: balance, celebración de clausura y envío en misión"
+      }
+    }
   },
   "news": {
     "title": "Nuestras últimas noticias",
@@ -220,6 +226,74 @@
     },
     "testimonials": {
       "intro": "Las palabras de quienes viajaron con nosotros."
+    },
+    "team": {
+      "intro": "Mujeres y hombres al servicio del turismo, la fe y la fraternidad.",
+      "listTitle": "El equipo"
+    },
+    "members": {
+      "intro": "Quienes dan vida a Catho Tours International y llevan sus valores.",
+      "membersTitle": "Nuestros miembros",
+      "membersText": "[Presentación de los miembros por completar]",
+      "associatesTitle": "Nuestros asociados",
+      "associatesText": "[Presentación de los asociados por completar]",
+      "joinTitle": "Únete a nosotros",
+      "joinText": "¿Quieres ser miembro o asociado? Escríbenos y te responderemos.",
+      "joinButton": "Contáctanos"
+    },
+    "commitments": {
+      "intro": "Viajar con Catho Tours International es también comprometerse. Esto es lo que guía cada uno de nuestros encuentros.",
+      "imageAlt": "Los participantes reunidos durante la edición en Costa de Marfil",
+      "items": {
+        "peace": {
+          "title": "Ser artesanos de paz",
+          "text": "La paz está en el centro de nuestros viajes. En Assinie, la enseñanza trató este tema: «Ser artesano de paz en la vida cotidiana»."
+        },
+        "fraternity": {
+          "title": "Hacer crecer la fraternidad",
+          "text": "Jóvenes de varios países viajan juntos, presentan su cultura y aprenden a conocerse."
+        },
+        "faith": {
+          "title": "Vivir la fe juntos",
+          "text": "Misas, momentos de oración y visitas a santuarios marcan el ritmo de nuestras ediciones."
+        },
+        "dialogue": {
+          "title": "Dialogar entre religiones",
+          "text": "También rezamos con otros creyentes, como en la celebración interreligiosa por la paz en Yamusukro."
+        },
+        "solidarity": {
+          "title": "Actuar por los demás",
+          "text": "La solidaridad forma parte del viaje: en Abiyán, una jornada se dedicó a las obras sociales y a una donación a los huérfanos."
+        },
+        "tourism": {
+          "title": "Viajar de otra manera",
+          "text": "Apostamos por un turismo solidario: ser acogidos por las comunidades locales y descubrir su patrimonio."
+        }
+      },
+      "ctaTitle": "¿Quieres comprometerte con nosotros?",
+      "ctaText": "Únete a la próxima edición o apoya nuestras acciones.",
+      "cta": "Ver nuestras ediciones"
+    },
+    "whereWeAre": {
+      "intro": "Catho Tours International está presente en África Occidental. Encuentra en el mapa nuestro punto de referencia y los países de nuestras ediciones.",
+      "mapLabel": "Mapa de África Occidental: Togo, Benín, Ghana, Costa de Marfil y Senegal",
+      "togo": "Togo",
+      "base": "Nuestro punto de referencia",
+      "visited": "Países visitados",
+      "upcoming": "Próxima edición",
+      "listTitle": "Nuestros países",
+      "baseTitle": "Encuéntranos",
+      "baseText": "Lomé, Togo\n[Dirección por completar]",
+      "contact": "Contáctanos",
+      "see": "Ver la edición"
     }
+  },
+  "people": {
+    "name": "[Nombre por completar]",
+    "role": "[Función por completar]",
+    "memberName": "[Miembro por completar]",
+    "associateName": "[Asociado por completar]",
+    "country": "[País por completar]",
+    "photoAlt": "Foto de {{name}}"
   }
 }

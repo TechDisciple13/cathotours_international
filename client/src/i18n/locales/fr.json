@@ -69,7 +69,13 @@
     "seeMore": "Voir plus de témoignages",
     "intro": "Retrouvez ici les temps forts de notre édition : {{name}}. [Présentation à compléter]",
     "soonTitle": "Prochaine édition",
-    "soonText": "Cette édition arrive bientôt. La page est prête : les photos et les témoignages seront ajoutés dès que l'édition aura eu lieu."
+    "soonText": "Cette édition arrive bientôt. La page est prête : les photos et les témoignages seront ajoutés dès que l'édition aura eu lieu.",
+    "about": {
+      "cotedivoire": {
+        "intro": "Du 12 au 18 août 2026, notre troisième édition nous a conduits à Abidjan, Assinie et Yamoussoukro : sept jours de découverte, de prière et de rencontres autour de la paix.",
+        "body": "## Trois villes, un même élan\nLe voyage commence par un rassemblement et une messe, avant la route vers Abidjan. Sur place, les délégations se présentent leurs pays, partagent un repas à l'ivoirienne et célèbrent ensemble à la chapelle des Frères Mineurs Capucins d'Angré.\nÀ Assinie, la journée du tourisme solidaire se vit avec la jeunesse paroissiale, autour d'un enseignement : « Être artisan de paix au quotidien ». À Yamoussoukro, la visite de la basilique Notre-Dame de la Paix s'accompagne d'une célébration interreligieuse pour la paix.\nDe retour à Abidjan, le programme réunit la messe dominicale à la cathédrale Saint-Paul, une soirée traditionnelle, la consécration au sanctuaire marial et un don aux orphelins.\n## Le programme, jour par jour\n- 12 août : rassemblement, messe et départ pour Abidjan\n- 13 août : accueil, forum des délégations et visite patrimoniale à Abidjan\n- 14 août : tourisme solidaire pour la paix à Assinie\n- 15 août : basilique, célébration interreligieuse et procession mariale à Yamoussoukro\n- 16 août : cathédrale Saint-Paul et soirée traditionnelle à Abidjan\n- 17 août : sanctuaire marial, don aux orphelins et Palais de la culture\n- 18 août : bilan, célébration de clôture et envoi en mission"
+      }
+    }
   },
   "news": {
     "title": "Nos dernières actualités",
@@ -87,7 +93,6 @@
       },
       "n2": {
         "title": "Visite du port of Cotonou et de la ville de Ouidah : une immersion dans l'histoire et la culture béninoises"
-    
       },
       "n3": {
         "title": "Remise de l'attestation de reconnaissance de l'impact ecclésial et interreligieux en Côte d'Ivoire : un moment de gratitude et de célébration"
@@ -287,6 +292,74 @@
     },
     "testimonials": {
       "intro": "Les témoignages de celles et ceux qui ont voyagé avec nous."
+    },
+    "team": {
+      "intro": "Des femmes et des hommes au service du tourisme, de la foi et de la fraternité.",
+      "listTitle": "L'équipe"
+    },
+    "members": {
+      "intro": "Celles et ceux qui font vivre Catho Tours International et portent ses valeurs.",
+      "membersTitle": "Nos membres",
+      "membersText": "[Présentation des membres à compléter]",
+      "associatesTitle": "Nos associés",
+      "associatesText": "[Présentation des associés à compléter]",
+      "joinTitle": "Nous rejoindre",
+      "joinText": "Vous souhaitez devenir membre ou associé ? Écrivez-nous, nous vous répondrons.",
+      "joinButton": "Nous contacter"
+    },
+    "commitments": {
+      "intro": "Voyager avec Catho Tours International, c'est aussi s'engager. Voici ce qui guide chacune de nos rencontres.",
+      "imageAlt": "Les participants réunis pendant l'édition en Côte d'Ivoire",
+      "items": {
+        "peace": {
+          "title": "Être artisans de paix",
+          "text": "La paix est au cœur de nos voyages. À Assinie, l'enseignement portait sur ce thème : « Être artisan de paix au quotidien »."
+        },
+        "fraternity": {
+          "title": "Faire grandir la fraternité",
+          "text": "Des jeunes de plusieurs pays voyagent ensemble, présentent leur culture et apprennent à se connaître."
+        },
+        "faith": {
+          "title": "Vivre la foi ensemble",
+          "text": "Messes, temps de prière et visites de sanctuaires donnent leur rythme à nos éditions."
+        },
+        "dialogue": {
+          "title": "Dialoguer entre religions",
+          "text": "Nous prions aussi avec d'autres croyants, comme lors de la célébration interreligieuse pour la paix à Yamoussoukro."
+        },
+        "solidarity": {
+          "title": "Agir pour les autres",
+          "text": "La solidarité fait partie du voyage : à Abidjan, une journée a été consacrée aux œuvres sociales et à un don aux orphelins."
+        },
+        "tourism": {
+          "title": "Voyager autrement",
+          "text": "Nous privilégions un tourisme solidaire : être accueillis par les communautés locales et découvrir leur patrimoine."
+        }
+      },
+      "ctaTitle": "Envie de vous engager avec nous ?",
+      "ctaText": "Rejoignez la prochaine édition ou soutenez nos actions.",
+      "cta": "Voir nos éditions"
+    },
+    "whereWeAre": {
+      "intro": "Catho Tours International est présente en Afrique de l'Ouest. Retrouvez sur la carte notre point d'attache et les pays de nos éditions.",
+      "mapLabel": "Carte de l'Afrique de l'Ouest : Togo, Bénin, Ghana, Côte d'Ivoire et Sénégal",
+      "togo": "Togo",
+      "base": "Notre point d'attache",
+      "visited": "Pays visités",
+      "upcoming": "Prochaine édition",
+      "listTitle": "Nos pays",
+      "baseTitle": "Nous trouver",
+      "baseText": "Lomé, Togo\n[Adresse à compléter]",
+      "contact": "Nous contacter",
+      "see": "Voir l'édition"
     }
+  },
+  "people": {
+    "name": "[Nom à compléter]",
+    "role": "[Fonction à compléter]",
+    "memberName": "[Membre à compléter]",
+    "associateName": "[Associé à compléter]",
+    "country": "[Pays à compléter]",
+    "photoAlt": "Photo de {{name}}"
   }
 }

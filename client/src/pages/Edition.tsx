@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import ImageSlot from '../components/ImageSlot'
 import PageHeader from '../components/PageHeader'
+import RichText from '../components/RichText'
 import TestimonialCard from '../components/TestimonialCard'
 import { editions, PHOTOS_PER_EDITION } from '../config/editions'
 import { img } from '../config/images'
@@ -19,15 +20,20 @@ export default function Edition() {
   if (!edition) return <NotFound />
   const own = testimonials.filter((x) => x.edition === edition.key)
   const shown = own.slice(0, 2)
+  // Présentation propre au pays si elle existe (editions.about.<clé>), sinon texte générique
+  const intro = t(`editions.about.${edition.key}.intro`, { defaultValue: t('editions.intro', { name }) })
+  const about = t(`editions.about.${edition.key}.body`, { defaultValue: '' })
 
   return (
     <>
-      <PageHeader breadcrumb={t('register.breadcrumb')} title={name} intro={highlight(t('editions.intro', { name }))} />
+      <PageHeader breadcrumb={t('register.breadcrumb')} title={name} intro={highlight(intro)} />
       <div className="mx-auto max-w-[1440px] px-5 py-8 md:px-10 md:py-12 xl:px-20">
         <div className="relative">
           <ImageSlot src={edition.image} alt={t('editions.imageAlt', { name })} label="Image à fournir" priority sizes="100vw" className="aspect-[16/9] w-full rounded-lg md:aspect-[21/8]" />
           {edition.soon && <span className="absolute left-3 top-3 rounded-full bg-brand-orange px-3 py-1 text-xs font-medium text-white">{t('editions.soon')}</span>}
         </div>
+
+        {about && <section className="max-w-3xl text-sm leading-relaxed md:text-base"><RichText text={about} /></section>}
 
         {edition.soon && (
           <aside className="mt-6 rounded-lg border border-brand-green/20 bg-surface p-4 md:p-6">

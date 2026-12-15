@@ -6,22 +6,22 @@ export interface PageDef {
   id: string
   path: string
   titleKey: string
-  kind?: 'editions' | 'contact' | 'testimonials'
+  kind?: 'editions' | 'contact' | 'testimonials' | 'team' | 'members' | 'commitments' | 'whereWeAre'
   event?: string
 }
 
 export const pages: PageDef[] = [
   // { id: 'history', path: '/notre-histoire', titleKey: 'nav.items.history' },
-  { id: 'team', path: '/equipe', titleKey: 'nav.items.team' },
-  { id: 'members', path: '/membres', titleKey: 'nav.items.members' },
-  { id: 'commitments', path: '/engagements', titleKey: 'nav.items.commitments' },
+  { id: 'team', path: '/equipe', titleKey: 'nav.items.team', kind: 'team' },
+  { id: 'members', path: '/membres', titleKey: 'nav.items.members', kind: 'members' },
+  { id: 'commitments', path: '/engagements', titleKey: 'nav.items.commitments', kind: 'commitments' },
   { id: 'testimonials', path: '/temoignages', titleKey: 'nav.items.testimonials', kind: 'testimonials' },
   { id: 'volunteering', path: '/volontarisme', titleKey: 'nav.items.volunteering' },
   { id: 'peacePrize', path: '/prix-de-la-paix', titleKey: 'nav.items.peacePrize' },
   { id: 'ecclesial', path: '/impact-ecclesial', titleKey: 'nav.items.ecclesial' },
   { id: 'regional', path: '/programme-regional', titleKey: 'nav.items.regional' },
   { id: 'tourism', path: '/tourisme', titleKey: 'nav.items.tourism' },
-  { id: 'whereWeAre', path: '/ou-sommes-nous', titleKey: 'nav.items.whereWeAre' },
+  { id: 'whereWeAre', path: '/ou-sommes-nous', titleKey: 'nav.items.whereWeAre', kind: 'whereWeAre' },
   { id: 'editions', path: '/editions', titleKey: 'nav.items.allEditions', kind: 'editions' },
   { id: 'aftercatho', path: '/activites/aftercatho', titleKey: 'nav.items.aftercatho', event: 'AfterCatho' },
   { id: 'universel', path: '/activites/universel', titleKey: 'nav.items.universel', event: "L'Universel" },

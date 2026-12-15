@@ -69,7 +69,13 @@
     "seeMore": "See more testimonials",
     "intro": "Discover the highlights of our edition: {{name}}. [Introduction to be completed]",
     "soonTitle": "Next edition",
-    "soonText": "This edition is coming soon. The page is ready: photos and testimonials will be added once the edition has taken place."
+    "soonText": "This edition is coming soon. The page is ready: photos and testimonials will be added once the edition has taken place.",
+    "about": {
+      "cotedivoire": {
+        "intro": "From 12 to 18 August 2026, our third edition took us to Abidjan, Assinie and Yamoussoukro: seven days of discovery, prayer and encounters centred on peace.",
+        "body": "## Three cities, one spirit\nThe journey begins with a gathering and a Mass before the road to Abidjan. There, the delegations introduce their countries to one another, share an Ivorian meal and celebrate together in the chapel of the Capuchin Friars Minor in Angré.\nIn Assinie, the solidarity tourism day is spent with the parish youth, around a teaching on “Being a peacemaker in everyday life”. In Yamoussoukro, the visit to the Basilica of Our Lady of Peace goes together with an interreligious celebration for peace.\nBack in Abidjan, the programme includes Sunday Mass at Saint Paul's Cathedral, a traditional evening, the consecration at the Marian shrine and a donation to orphans.\n## The programme, day by day\n- 12 August: gathering, Mass and departure for Abidjan\n- 13 August: welcome, delegations' forum and heritage visit in Abidjan\n- 14 August: solidarity tourism for peace in Assinie\n- 15 August: basilica, interreligious celebration and Marian procession in Yamoussoukro\n- 16 August: Saint Paul's Cathedral and traditional evening in Abidjan\n- 17 August: Marian shrine, donation to orphans and Palace of Culture\n- 18 August: review, closing celebration and sending forth"
+      }
+    }
   },
   "news": {
     "title": "Our latest news",
@@ -220,6 +226,74 @@
     },
     "testimonials": {
       "intro": "Words from those who travelled with us."
+    },
+    "team": {
+      "intro": "Women and men at the service of tourism, faith and fraternity.",
+      "listTitle": "The team"
+    },
+    "members": {
+      "intro": "The people who bring Catho Tours International to life and carry its values.",
+      "membersTitle": "Our members",
+      "membersText": "[Introduction of members to be completed]",
+      "associatesTitle": "Our associates",
+      "associatesText": "[Introduction of associates to be completed]",
+      "joinTitle": "Join us",
+      "joinText": "Would you like to become a member or an associate? Write to us and we will reply.",
+      "joinButton": "Contact us"
+    },
+    "commitments": {
+      "intro": "Travelling with Catho Tours International is also a commitment. Here is what guides each of our encounters.",
+      "imageAlt": "Participants gathered during the Ivory Coast edition",
+      "items": {
+        "peace": {
+          "title": "Being peacemakers",
+          "text": "Peace is at the heart of our journeys. In Assinie, the teaching was on this theme: “Being a peacemaker in everyday life”."
+        },
+        "fraternity": {
+          "title": "Growing in fraternity",
+          "text": "Young people from several countries travel together, present their cultures and get to know one another."
+        },
+        "faith": {
+          "title": "Living our faith together",
+          "text": "Masses, times of prayer and visits to shrines set the rhythm of our editions."
+        },
+        "dialogue": {
+          "title": "Dialogue between religions",
+          "text": "We also pray with other believers, as during the interreligious celebration for peace in Yamoussoukro."
+        },
+        "solidarity": {
+          "title": "Acting for others",
+          "text": "Solidarity is part of the journey: in Abidjan, one day was devoted to social works and a donation to orphans."
+        },
+        "tourism": {
+          "title": "Travelling differently",
+          "text": "We favour solidarity tourism: being welcomed by local communities and discovering their heritage."
+        }
+      },
+      "ctaTitle": "Would you like to get involved?",
+      "ctaText": "Join the next edition or support our work.",
+      "cta": "See our editions"
+    },
+    "whereWeAre": {
+      "intro": "Catho Tours International is present in West Africa. Find our home base and the countries of our editions on the map.",
+      "mapLabel": "Map of West Africa: Togo, Benin, Ghana, Ivory Coast and Senegal",
+      "togo": "Togo",
+      "base": "Our home base",
+      "visited": "Countries visited",
+      "upcoming": "Next edition",
+      "listTitle": "Our countries",
+      "baseTitle": "Find us",
+      "baseText": "Lomé, Togo\n[Address to be completed]",
+      "contact": "Contact us",
+      "see": "See the edition"
     }
+  },
+  "people": {
+    "name": "[Name to be completed]",
+    "role": "[Role to be completed]",
+    "memberName": "[Member to be completed]",
+    "associateName": "[Associate to be completed]",
+    "country": "[Country to be completed]",
+    "photoAlt": "Photo of {{name}}"
   }
 }
