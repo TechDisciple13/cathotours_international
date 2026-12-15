@@ -33,6 +33,9 @@ export default function Edition() {
           <aside className="mt-6 rounded-lg border border-brand-green/20 bg-surface p-4 md:p-6">
             <h2 className="text-base font-semibold text-brand-green md:text-lg">{t('editions.soonTitle')}</h2>
             <p className="mt-1 text-sm text-ink/80">{t('editions.soonText')}</p>
+            {edition.event && (
+              <Link to={`/inscription?event=${encodeURIComponent(edition.event)}`} className="mt-4 inline-block rounded-full bg-brand-orange px-7 py-3 text-sm font-medium text-white hover:brightness-90">{t('nav.register')}</Link>
+            )}
           </aside>
         )}
 

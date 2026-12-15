@@ -9,6 +9,7 @@ export interface Edition {
   path: string
   image: string
   soon?: boolean
+  event?: string // édition à venir ouverte aux préinscriptions : `value` de config/registration.ts
 }
 
 const edition = (key: Edition['key'], slug: string, code: string, soon = false): Edition => ({
@@ -19,7 +20,7 @@ export const editions: Edition[] = [
   edition('benin', 'benin', 'bn'),
   edition('ghana', 'ghana', 'gh'),
   edition('cotedivoire', 'cote-divoire', 'ci'),
-  edition('senegal', 'senegal', 'sn', true),
+  { ...edition('senegal', 'senegal', 'sn', true), event: 'Sénégal 2027' },
 ]
 
 export const PHOTOS_PER_EDITION = 8
